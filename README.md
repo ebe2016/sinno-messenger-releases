@@ -1,6 +1,6 @@
 # SINNOGRAM — public APK releases
 
-Latest: **A039** — [download SINNOGRAM_A039.apk](https://github.com/ebe2016/sinno-messenger-releases/releases/download/A039/SINNOGRAM_A039.apk) · [release notes](https://github.com/ebe2016/sinno-messenger-releases/releases/tag/A039)
+Latest: **A040** — [download SINNOGRAM_A040.apk](https://github.com/ebe2016/sinno-messenger-releases/releases/download/A040/SINNOGRAM_A040.apk) · [release notes](https://github.com/ebe2016/sinno-messenger-releases/releases/tag/A040)
 
 ## If Google Play Protect blocks the install
 If Google Play Protect says **"App blocked"** or **"Unsafe app"**:
